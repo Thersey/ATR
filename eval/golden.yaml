@@ -1,0 +1,11 @@
+# Human-authored golden set. AI must never write or "fix" this file.
+# Schema (Phase 3):
+# - id: q001
+#   question: "..."
+#   answerable: true
+#   expected_answer: "..."
+#   source_files: ["x.pdf"]
+#   source_passage: "..."
+#   category: easy | multi-hop | proper-noun | ambiguous | unanswerable
+
+[]

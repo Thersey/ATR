@@ -1,0 +1,21 @@
+# Map each PDF filename in corpus/ to metadata.
+# Files present on disk but missing here are skipped (with a warning).
+# Do not invent metadata — use exact act_name spelling from the document.
+
+# doc_type must be one of:
+#   tech_rider | stage_plot | input_list | advance_pack | venue_spec | other
+#
+# year may be null when unknown.
+#
+# Example:
+# files:
+#   "band-tech-rider-2024.pdf":
+#     act_name: "The Example Band"
+#     doc_type: tech_rider
+#     year: 2024
+#   "mystery-stage-plot.pdf":
+#     act_name: "Mystery Act"
+#     doc_type: stage_plot
+#     year: null
+
+files: {}

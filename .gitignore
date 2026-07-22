@@ -1,0 +1,16 @@
+node_modules/
+.env
+.env.local
+.next/
+dist/
+*.log
+.DS_Store
+
+# Corpus PDFs can be large; keep the manifest
+corpus/*
+!corpus/manifest.yaml
+!corpus/.gitkeep
+
+# Eval run artifacts
+eval/runs/*
+!eval/runs/.gitkeep

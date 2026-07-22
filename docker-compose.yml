@@ -1,0 +1,21 @@
+services:
+  db:
+    image: pgvector/pgvector:pg16
+    container_name: ask-the-rider-db
+    ports:
+      - "5432:5432"
+    environment:
+      POSTGRES_USER: atr
+      POSTGRES_PASSWORD: atr
+      POSTGRES_DB: ask_the_rider
+    volumes:
+      - atr_pgdata:/var/lib/postgresql/data
+      - ./db/init.sql:/docker-entrypoint-initdb.d/init.sql:ro
+    healthcheck:
+      test: ["CMD-SHELL", "pg_isready -U atr -d ask_the_rider"]
+      interval: 2s
+      timeout: 5s
+      retries: 15
+
+volumes:
+  atr_pgdata:
